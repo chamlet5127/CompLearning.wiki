@@ -1,4 +1,4 @@
 ## Computational Learning Resources
 * Basic computing languages/applications:
-** MATLAB tutorials
+    - MATLAB tutorials
 ** Python tutorials
